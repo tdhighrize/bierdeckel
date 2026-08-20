@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Bierdeckel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Bierdeckel">
+<meta name="theme-color" content="#151E1A">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEtUlEQVR42u3dPU7jQBgGYGNxBGgokCiBkmqr1XKIPUSuQM0VcggOwYqKihIouQCH2AIJRSRRbM+fZ/y8BwDHfvJ+40kMR6fnZ53IrvROgcAhcAgcAofAIXAIHAKHwCFwiMAhcEh4josfwevTg8uwL9e//xb87UdFPrIHogooWXEwUZeSHDiYqFRJT0a9SX1uEzYHFrVXSE+GCsnXHFg0UyE9GSokBw4yGvMRbayEHNPH24uLup2Lq5uy8yUOjgkygEgNJdxHBBxjZWyzCHmLNJzwExXoIxTHKBmbrxaIyVBGnboQH33+l3dxdUPGhLHyfdKyTeSg5hhYG5ssXOa4b7Ok5dGTUe/idGCFTL6R7GdlXBL5yDpWhmD8Om4sMrz9hpzkCcOlTypDSt30RhkuaceK2sg2X1KkTweZjJw+UlT1aBwH24mM2foYO1k8tyK5cKiNlobLOBy+sVF7Rl3BmM2hNhorD2sOgUOS4rDgWNqyI1pzWHC0t+wwVgQOgUPgEDgEDoFD4BA4BA6BQwQOgUMi5Hg+h/Lrz+5Hsp7/PWT4UbF+e8RXoTkEDum6ruseVys4ZK+MinzAkSP3lyebJmrxAUcOGdYcodm3nt+3/p9hfhzq/eXJPhlVlIfmKFYY8/cBR7FRcrtez/xVHLd3YcpuQ7XBQnOQsbzmKJWDa4iKWMCRj0WNMowVMjRHORZ3759d1z3X+QI1R3IZ9QYOMirBUXAHfeCvflytDsq4e//clFHj13w0h8KwIM0loyUWcMS+Wa3n02NjJU4a2xHXHFhoDjLgIMNYiZPAL3NgoTnIsCCNer+6KBYzbY78O+hDdsQPymjpEVljZWhhLLMzlj5Wmv82huZILmPJ6ckgw1jBQnOQAceo/PgLCPtuSchYHA77nnCQYUGKxcKbI3wHPbOMJvfO22yOgzIUxhLXHI+rFRlw7JZhkWGsYKE5yIAjtQz7nosbK1hoDjI0R1QZWCyxOYZ8uEpG+zi2N56H7IgHypi2bd/q3nkdY2XEByXN/REEzRFJhiwKBxnGyu5bEh+haY4pN6tkLLQ5PNAMx8TCuHv/fHbRljZWwnfEG95vWG5z+KBEc5ABx8gcXF1uy5jVfxJte5aVX3Ps8+H5RDjcr8IxmMLtek0GHDt8YAGHUVJHZv19jlFr/ig3CGN/SNs7bP6CscAhcAgcAofAIXAIHAKHwCFwiKTDcXF103Xdx9uLc1owX+f/61pkxXH922PKLWT4dTRWBA4pi8Oyo6UFx2gclh3LWXDEHyvKo5nasOaQqDgO9pLymG1tjF0VJGkOPmofKDnGCh95ZMzoVnZIO6WALCFne8Kd5tHp+dm0A3p9ehjumpV0nZFIRvKx8n3c5ktBGQXWHAMx8lFcxuSty+ljZfhwMWIKFkbIpna+TbDNCtEiE1jkf3eFNseo8tg3X3RJohMV+FlYBBwTfFiCpLhZjSsjGo5pPkCJDiKijJg4An1IxMT6ZkU/w2OSmVyFfrZHJsXPf8yxYsQ0wyJJc6iQZmQkbA4VUjWLtM2hQmqXkaM5tEi977esOCipq4PL4ACliqFcHofMNp5bETgEDoFD4BA4BA6BQ+AQOAQOEThkeP4DE9g+wmBNqokAAAAASUVORK5CYII=">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEtUlEQVR42u3dPU7jQBgGYGNxBGgokCiBkmqr1XKIPUSuQM0VcggOwYqKihIouQCH2AIJRSRRbM+fZ/y8BwDHfvJ+40kMR6fnZ53IrvROgcAhcAgcAofAIXAIHAKHwCFwiMAhcEh4josfwevTg8uwL9e//xb87UdFPrIHogooWXEwUZeSHDiYqFRJT0a9SX1uEzYHFrVXSE+GCsnXHFg0UyE9GSokBw4yGvMRbayEHNPH24uLup2Lq5uy8yUOjgkygEgNJdxHBBxjZWyzCHmLNJzwExXoIxTHKBmbrxaIyVBGnboQH33+l3dxdUPGhLHyfdKyTeSg5hhYG5ssXOa4b7Ok5dGTUe/idGCFTL6R7GdlXBL5yDpWhmD8Om4sMrz9hpzkCcOlTypDSt30RhkuaceK2sg2X1KkTweZjJw+UlT1aBwH24mM2foYO1k8tyK5cKiNlobLOBy+sVF7Rl3BmM2hNhorD2sOgUOS4rDgWNqyI1pzWHC0t+wwVgQOgUPgEDgEDoFD4BA4BA6BQwQOgUMi5Hg+h/Lrz+5Hsp7/PWT4UbF+e8RXoTkEDum6ruseVys4ZK+MinzAkSP3lyebJmrxAUcOGdYcodm3nt+3/p9hfhzq/eXJPhlVlIfmKFYY8/cBR7FRcrtez/xVHLd3YcpuQ7XBQnOQsbzmKJWDa4iKWMCRj0WNMowVMjRHORZ3759d1z3X+QI1R3IZ9QYOMirBUXAHfeCvflytDsq4e//clFHj13w0h8KwIM0loyUWcMS+Wa3n02NjJU4a2xHXHFhoDjLgIMNYiZPAL3NgoTnIsCCNer+6KBYzbY78O+hDdsQPymjpEVljZWhhLLMzlj5Wmv82huZILmPJ6ckgw1jBQnOQAceo/PgLCPtuSchYHA77nnCQYUGKxcKbI3wHPbOMJvfO22yOgzIUxhLXHI+rFRlw7JZhkWGsYKE5yIAjtQz7nosbK1hoDjI0R1QZWCyxOYZ8uEpG+zi2N56H7IgHypi2bd/q3nkdY2XEByXN/REEzRFJhiwKBxnGyu5bEh+haY4pN6tkLLQ5PNAMx8TCuHv/fHbRljZWwnfEG95vWG5z+KBEc5ABx8gcXF1uy5jVfxJte5aVX3Ps8+H5RDjcr8IxmMLtek0GHDt8YAGHUVJHZv19jlFr/ig3CGN/SNs7bP6CscAhcAgcAofAIXAIHAKHwCFwiKTDcXF103Xdx9uLc1owX+f/61pkxXH922PKLWT4dTRWBA4pi8Oyo6UFx2gclh3LWXDEHyvKo5nasOaQqDgO9pLymG1tjF0VJGkOPmofKDnGCh95ZMzoVnZIO6WALCFne8Kd5tHp+dm0A3p9ehjumpV0nZFIRvKx8n3c5ktBGQXWHAMx8lFcxuSty+ljZfhwMWIKFkbIpna+TbDNCtEiE1jkf3eFNseo8tg3X3RJohMV+FlYBBwTfFiCpLhZjSsjGo5pPkCJDiKijJg4An1IxMT6ZkU/w2OSmVyFfrZHJsXPf8yxYsQ0wyJJc6iQZmQkbA4VUjWLtM2hQmqXkaM5tEi977esOCipq4PL4ACliqFcHofMNp5bETgEDoFD4BA4BA6BQ+AQOAQOEThkeP4DE9g+wmBNqokAAAAASUVORK5CYII=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --night: #151E1A;
+  --night-2: #1E2A24;
+  --deckel: #EADFC4;
+  --edge: #C9B591;
+  --ink: #23201A;
+  --ink-soft: rgba(35,32,26,.5);
+  --accent: #A8492E;
+}
+* { box-sizing: border-box; }
+html, body {
+  height: 100%; margin: 0; padding: 0;
+  background: var(--night);
+  overscroll-behavior: none;
+}
+body {
+  display: flex; flex-direction: column;
+  background: radial-gradient(120% 80% at 50% 0%, var(--night-2) 0%, var(--night) 70%);
+  color: var(--deckel);
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none; user-select: none;
+  padding-top: env(safe-area-inset-top);
+  overflow: hidden;
+}
+button { font: inherit; }
+
+/* ---- Modus-Schalter ---- */
+#switch { display: flex; gap: 2px; padding: 14px 16px 10px; }
+.tab {
+  flex: 1; border: 0; background: transparent; cursor: pointer;
+  padding: 10px 0 12px; color: rgba(234,223,196,.42);
+  font-family: 'Oswald', system-ui, sans-serif; font-size: 13px;
+  letter-spacing: .22em; text-transform: uppercase;
+  border-bottom: 2px solid rgba(234,223,196,.14);
+  transition: color .2s, border-color .2s;
+}
+.tab[aria-selected="true"] { color: var(--deckel); border-bottom-color: var(--accent); }
+.tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---- Der Deckel ---- */
+#card {
+  flex: 1; margin: 6px 16px 14px; min-height: 0;
+  background: var(--deckel); border-radius: 22px; padding: 7px;
+  box-shadow: 0 14px 34px rgba(0,0,0,.45); display: flex;
+}
+#inner {
+  flex: 1; min-height: 0; border: 1px solid var(--edge); border-radius: 16px;
+  display: flex; flex-direction: column; padding: 16px 16px 14px;
+}
+#eyebrow {
+  font-family: 'Oswald', system-ui, sans-serif; font-size: 11px; letter-spacing: .26em;
+  text-transform: uppercase; color: var(--ink-soft); text-align: center;
+}
+#marks {
+  flex: 1; min-height: 0; margin: 12px 0 4px;
+  display: flex; flex-wrap: wrap; align-content: flex-start; justify-content: center;
+  gap: 10px 12px; overflow-y: auto; -webkit-overflow-scrolling: touch;
+}
+#marks.empty {
+  align-content: center; color: var(--ink-soft); font-size: 14px; text-align: center; padding: 0 24px;
+}
+.stroke { stroke: var(--ink); stroke-width: 3.4; stroke-linecap: round; }
+.stroke.new { stroke-dasharray: 64; stroke-dashoffset: 64; animation: draw .26s cubic-bezier(.4,0,.2,1) forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+#total { text-align: center; padding-top: 8px; border-top: 1px solid var(--edge); }
+#big {
+  font-family: 'Oswald', system-ui, sans-serif; font-weight: 600; color: var(--ink);
+  font-size: 46px; line-height: 1; font-variant-numeric: tabular-nums;
+}
+#sub { margin-top: 5px; font-size: 13px; color: var(--ink-soft); }
+
+/* ---- Buttons ---- */
+#pad { padding: 0 16px calc(14px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 9px; }
+.add {
+  display: flex; align-items: center; justify-content: space-between;
+  width: 100%; min-height: 62px; padding: 0 20px;
+  border: 0; border-radius: 15px; cursor: pointer;
+  background: var(--accent); color: #F6EEDC;
+  font-family: 'Oswald', system-ui, sans-serif; font-size: 19px; letter-spacing: .04em;
+  transition: transform .07s ease-out, filter .15s;
+}
+.add.alt { background: rgba(234,223,196,.1); color: var(--deckel); box-shadow: inset 0 0 0 1px rgba(234,223,196,.24); }
+.add:active { transform: scale(.975); filter: brightness(1.08); }
+.add .tag { font-size: 13px; letter-spacing: .1em; opacity: .72; }
+.add:focus-visible { outline: 2px solid var(--deckel); outline-offset: 2px; }
+
+#fix { display: flex; gap: 9px; margin-top: 1px; }
+.mini {
+  flex: 1; min-height: 44px; border-radius: 12px; cursor: pointer;
+  background: transparent; color: rgba(234,223,196,.62);
+  border: 1px solid rgba(234,223,196,.16);
+  font-family: 'Oswald', system-ui, sans-serif; font-size: 14px; letter-spacing: .06em;
+  transition: background .15s, color .15s;
+}
+.mini:active { background: rgba(234,223,196,.09); color: var(--deckel); }
+.mini:disabled { opacity: .3; }
+#clear {
+  width: 100%; min-height: 40px; margin-top: 2px; border: 0; background: transparent;
+  color: rgba(234,223,196,.4); cursor: pointer; font-size: 13px;
+}
+#clear:disabled { opacity: .35; }
+#note { text-align: center; font-size: 11px; color: rgba(234,223,196,.34); padding: 0 20px 8px; }
+#note:empty { display: none; }
+
+/* ---- Bestätigung ---- */
+#veil {
+  position: fixed; inset: 0; z-index: 20;
+  background: rgba(9,14,11,.72); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+  display: flex; align-items: center; justify-content: center; padding: 24px;
+  animation: fade .16s ease-out;
+}
+#veil[hidden] { display: none; }
+@keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+#dialog {
+  width: 100%; max-width: 340px; background: var(--deckel); color: var(--ink);
+  border-radius: 18px; padding: 22px 20px 16px; text-align: center;
+}
+#dialog h2 { font-family: 'Oswald', system-ui, sans-serif; font-size: 21px; font-weight: 600; margin: 0 0 8px; }
+#dialog p { font-size: 14px; line-height: 1.45; color: var(--ink-soft); margin: 0 0 18px; }
+#dialog .row { display: flex; flex-direction: column; gap: 8px; }
+#dialog button { min-height: 48px; border: 0; border-radius: 12px; cursor: pointer;
+  font-family: 'Oswald', system-ui, sans-serif; font-size: 16px; letter-spacing: .04em; }
+.yes { background: var(--accent); color: #F6EEDC; }
+.no { background: transparent; color: var(--ink-soft); box-shadow: inset 0 0 0 1px var(--edge); }
+
+@media (prefers-reduced-motion: reduce) {
+  .stroke.new { animation-duration: .01ms; stroke-dashoffset: 0; }
+  .add:active { transform: none; }
+}
+</style>
+</head>
+<body>
+
+<div id="switch" role="tablist">
+  <button class="tab" role="tab" data-mode="tennis" aria-selected="true">Tennis</button>
+  <button class="tab" role="tab" data-mode="kneipe" aria-selected="false">Kneipe</button>
+</div>
+
+<div id="card">
+  <div id="inner">
+    <div id="eyebrow">Vereinsdeckel</div>
+    <div id="marks" class="empty" aria-live="polite"></div>
+    <div id="total">
+      <div id="big">0,00 €</div>
+      <div id="sub"></div>
+    </div>
+  </div>
+</div>
+
+<div id="pad">
+  <button class="add" id="b1"><span id="b1l">Getränk</span><span class="tag" id="b1t">2,00 €</span></button>
+  <button class="add alt" id="b2"><span id="b2l">Getränk</span><span class="tag" id="b2t">1,50 €</span></button>
+  <div id="fix">
+    <button class="mini" id="m1">− 2,00 €</button>
+    <button class="mini" id="m2">− 1,50 €</button>
+  </div>
+  <button id="clear">Deckel löschen</button>
+</div>
+<div id="note"></div>
+
+<div id="veil" hidden>
+  <div id="dialog" role="dialog" aria-modal="true">
+    <h2>Deckel löschen?</h2>
+    <p id="dtext"></p>
+    <div class="row">
+      <button class="yes" id="yes">Ja, löschen</button>
+      <button class="no" id="no">Abbrechen</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var KEY = 'bierdeckel:v1';
+  var EMPTY = { tennis: { g200: 0, g150: 0 }, kneipe: { bier: 0, andere: 0 } };
+  var mode = 'tennis';
+  var shown = 0;          // wie viele Striche gerade gezeichnet sind
+  var data = load();
+
+  function load() {
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (!raw) return clone(EMPTY);
+      var p = JSON.parse(raw);
+      return {
+        tennis: { g200: num(p.tennis && p.tennis.g200), g150: num(p.tennis && p.tennis.g150) },
+        kneipe: { bier: num(p.kneipe && p.kneipe.bier), andere: num(p.kneipe && p.kneipe.andere) }
+      };
+    } catch (e) {
+      note('Gespeicherter Deckel war unlesbar – neu angefangen.');
+      return clone(EMPTY);
+    }
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(data)); note(''); }
+    catch (e) { note('Speichern klemmt – Striche gelten nur bis zum Schließen.'); }
+  }
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  function num(v) { v = Math.floor(Number(v)); return isFinite(v) && v > 0 ? v : 0; }
+  function note(t) { document.getElementById('note').textContent = t; }
+  function eur(c) { return (c / 100).toFixed(2).replace('.', ',') + ' €'; }
+
+  // feste, aus dem Index abgeleitete Neigung – gleicher Strich sieht immer gleich aus
+  function jitter(i, spread) {
+    var s = Math.sin(i * 12.9898) * 43758.5453;
+    return ((s - Math.floor(s)) - 0.5) * spread;
+  }
+
+  function tally(count, animateFrom) {
+    var box = document.getElementById('marks');
+    box.textContent = '';
+    box.className = count === 0 ? 'empty' : '';
+    if (count === 0) {
+      box.textContent = mode === 'tennis' ? 'Deckel ist leer.' : 'Noch kein Bier.';
+      return;
+    }
+    var NS = 'http://www.w3.org/2000/svg';
+    for (var g = 0; g * 5 < count; g++) {
+      var n = Math.min(5, count - g * 5);
+      var svg = document.createElementNS(NS, 'svg');
+      svg.setAttribute('width', 46); svg.setAttribute('height', 42);
+      svg.setAttribute('viewBox', '0 0 46 42'); svg.setAttribute('aria-hidden', 'true');
+      for (var i = 0; i < Math.min(4, n); i++) {
+        var idx = g * 5 + i, x = 7 + i * 9.5;
+        svg.appendChild(line(NS, x + jitter(idx, 2.4), 5 + jitter(idx + 7, 2),
+                                 x - jitter(idx, 2.4), 36 + jitter(idx + 3, 2), idx >= animateFrom));
+      }
+      if (n === 5) {
+        svg.appendChild(line(NS, 2, 35 + jitter(g, 2), 43, 7 + jitter(g + 5, 2), g * 5 + 4 >= animateFrom));
+      }
+      box.appendChild(svg);
+    }
+  }
+  function line(NS, x1, y1, x2, y2, isNew) {
+    var l = document.createElementNS(NS, 'line');
+    l.setAttribute('x1', x1); l.setAttribute('y1', y1);
+    l.setAttribute('x2', x2); l.setAttribute('y2', y2);
+    l.setAttribute('class', isNew ? 'stroke new' : 'stroke');
+    return l;
+  }
+
+  function render(animate) {
+    var t = data.tennis, k = data.kneipe, isT = mode === 'tennis';
+    var count = isT ? t.g200 + t.g150 : k.bier + k.andere;
+    var cents = t.g200 * 200 + t.g150 * 150;
+
+    document.documentElement.style.setProperty('--accent', isT ? '#A8492E' : '#C98A22');
+    document.getElementById('eyebrow').textContent = isT ? 'Vereinsdeckel' : 'Kneipendeckel';
+    document.getElementById('big').textContent = isT ? eur(cents) : String(count);
+    document.getElementById('sub').textContent = isT
+      ? t.g200 + ' × 2,00 €  ·  ' + t.g150 + ' × 1,50 €'
+      : k.bier + ' Bier  ·  ' + k.andere + ' anderes';
+
+    document.getElementById('b1l').textContent = isT ? 'Getränk' : 'Bier';
+    document.getElementById('b1t').textContent = isT ? '2,00 €' : '+1';
+    document.getElementById('b2l').textContent = isT ? 'Getränk' : 'Anderes Getränk';
+    document.getElementById('b2t').textContent = isT ? '1,50 €' : '+1';
+    document.getElementById('m1').textContent = isT ? '− 2,00 €' : '− Bier';
+    document.getElementById('m2').textContent = isT ? '− 1,50 €' : '− anderes';
+    document.getElementById('m1').disabled = isT ? !t.g200 : !k.bier;
+    document.getElementById('m2').disabled = isT ? !t.g150 : !k.andere;
+    document.getElementById('clear').disabled = count === 0;
+
+    tally(count, animate ? shown : count);
+    shown = count;
+  }
+
+  function bump(slot, delta) {
+    var isT = mode === 'tennis';
+    var field = slot === 1 ? (isT ? 'g200' : 'bier') : (isT ? 'g150' : 'andere');
+    data[mode][field] = Math.max(0, data[mode][field] + delta);
+    if (navigator.vibrate) navigator.vibrate(delta > 0 ? 12 : 6);
+    save(); render(true);
+  }
+
+  document.getElementById('b1').onclick = function () { bump(1, 1); };
+  document.getElementById('b2').onclick = function () { bump(2, 1); };
+  document.getElementById('m1').onclick = function () { bump(1, -1); };
+  document.getElementById('m2').onclick = function () { bump(2, -1); };
+
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (tab) {
+    tab.onclick = function () {
+      mode = tab.dataset.mode;
+      Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (o) {
+        o.setAttribute('aria-selected', o === tab ? 'true' : 'false');
+      });
+      render(false);
+    };
+  });
+
+  var veil = document.getElementById('veil');
+  document.getElementById('clear').onclick = function () {
+    var isT = mode === 'tennis', t = data.tennis, k = data.kneipe;
+    var count = isT ? t.g200 + t.g150 : k.bier + k.andere;
+    document.getElementById('dtext').textContent = isT
+      ? count + ' Getränke über ' + eur(t.g200 * 200 + t.g150 * 150) +
+        ' werden auf null gesetzt. Das lässt sich nicht rückgängig machen.'
+      : count + ' Getränke werden auf null gesetzt. Das lässt sich nicht rückgängig machen.';
+    veil.hidden = false;
+  };
+  document.getElementById('no').onclick = function () { veil.hidden = true; };
+  veil.onclick = function (e) { if (e.target === veil) veil.hidden = true; };
+  document.getElementById('yes').onclick = function () {
+    data[mode] = clone(EMPTY[mode]);
+    veil.hidden = true;
+    save(); shown = 0; render(false);
+  };
+
+  // Doppeltipp-Zoom unterbinden
+  document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
+
+  render(false);
+})();
+</script>
+</body>
+</html>
